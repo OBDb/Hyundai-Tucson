@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     CLR_DIST: 20972
   response: 7E804413151EC
+- expected_values:
+    CLR_DIST: 21039
+  response: 7E8044131522F
