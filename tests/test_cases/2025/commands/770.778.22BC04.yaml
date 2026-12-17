@@ -9,6 +9,16 @@ test_cases:
     TUCSON_LOCK_FR: 0
   response: |-
     778100B62BC04BFFEBF
+    778217800020200AAAA
+- expected_values:
+    TUCSON_BELT_RL: 0
+    TUCSON_BELT_RM: 0
+    TUCSON_BELT_RR: 1
+    TUCSON_GEAR_R: 0
+    TUCSON_LOCK_FL: 0
+    TUCSON_LOCK_FR: 0
+  response: |-
+    778100B62BC04BFFEBF
     7782178000F0200AAAA
 - expected_values:
     TUCSON_BELT_RL: 0
